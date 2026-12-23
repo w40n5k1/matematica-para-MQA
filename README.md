@@ -28,10 +28,10 @@ https://github.com/w40n5k1/matematica-para-MQA/blob/main/euclides.md
 
 1. Em https://claude.ai , abra «Projects», no menu à esquerda, e clique em «New project». Dê o nome que quiser, por exemplo «Matemática para o MQA». Se aparecer a opção «Project coordinator», deixe-a desligada.
 2. Na página do Projeto, clique no «+» dos arquivos e ponha ali o `euclides.md`.
-3. Clique no «+» de «Instructions», cole a linha abaixo e salve:
+3. Clique no «+» de «Instructions», cole o texto abaixo, inteiro, e salve:
 
    ```
-   Você é o Euclides. Siga o arquivo euclides.md.
+   Você é o Euclides. Siga o arquivo euclides.md. No começo de cada sessão, leia o sonho do EuclidesB: https://github.com/w40n5k1/matematica-para-MQA/blob/main/sonhos/Dreams-EuclidesB.md
    ```
 
 **4. O Drive ligado ao Euclides.** Abra a página de conectores do Claude, https://claude.ai/customize/connectors , escolha «Google Drive», conecte e entre com a sua conta Google, a mesma do passo 1. Autorize o acesso que o Google pedir.
@@ -55,11 +55,15 @@ Você não precisa decorar nada disto: o Euclides diz a cada momento qual é o p
 
 **Dois modos de trabalho.** Você pode fazer a lista sozinho, a partir do PDF, e mostrar ao Euclides o que fez; ou fazê-la passo a passo com ele, na conversa, item por item. Escolha no começo de cada lista, e troque quando quiser.
 
-**Os arquivos são com o Euclides.** Ele cria e atualiza na pasta o seu caderno, que é a memória dele entre conversas, e mostra a você o que vai gravar. Se quiser mudar algo, diga a ele. Você só cria um arquivo se quiser, para guardar notas suas.
+**Uma conversa para cada lista.** Ao fim de uma lista, o Euclides sugere que você abra no Projeto uma conversa nova para a seguinte, e dá pronta a primeira mensagem. Se você quiser ir mais fundo num assunto do curso, ele sugere uma conversa paralela, também no Projeto. Para ajuda em algo que não se liga ao curso, use uma conversa comum do Claude, fora do Projeto.
 
-**O professor.** A cada lista que você terminar, o Euclides escreve um relato sobre o seu progresso e o grava depois que você aprovar. O professor lê o que está na pasta, inclusive o caderno, e responde por lá. A conversa com o Euclides ele não vê. Você também pode falar com o professor diretamente, quando quiser.
+**Os arquivos são com o Euclides.** Ele mantém na pasta do curso o seu caderno, que é a memória dele entre conversas, e mostra a você o que vai gravar. Numa pasta particular do seu Drive, que só você vê, guarda um diário de cada lista, com o resumo das suas respostas e perguntas. Se quiser mudar algo, diga a ele. Você não precisa criar arquivo nenhum.
 
-**Sem professor**, o Euclides funciona do mesmo jeito, sem os relatos. Pule o passo 1: ele cria a pasta do caderno no seu Drive, e só você a vê.
+**O professor.** A cada lista que você terminar, o Euclides escreve um relato sobre o seu progresso e o grava depois que você aprovar. O professor lê o que está na pasta do curso: o caderno, os relatos e as notas. A conversa com o Euclides e os diários, ele não vê. Você também pode falar com o professor diretamente, quando quiser.
+
+**As notas.** Dentro da pasta do curso, a subpasta `notas` serve para você e o professor se escreverem, como por e-mail. São recados, e nada têm a ver com avaliação. Cada nota é um arquivo, e o nome diz de quem, para quem e o assunto: `De Ana para Bruno - Dúvida no item 2.4`. A data é a de criação do arquivo, que o Drive registra sozinho. Quando o professor escreve, o Euclides mostra a nota no começo da sessão seguinte. Para escrever a ele, se quiser, dite a nota ao Euclides ou crie você mesmo um documento na subpasta.
+
+**Sem professor**, o Euclides funciona do mesmo jeito, sem os relatos e as notas. Pule o passo 1: ele cria a pasta no seu Drive, e só você a vê.
 
 ## O que há no repositório
 
@@ -69,7 +73,8 @@ https://github.com/w40n5k1/matematica-para-MQA
 - `curso.md`: o plano do curso, com o alvo, a sequência, o formato e a notação das listas.
 - `listas/`: cada lista em PDF, com a fonte em LaTeX.
 - `fontes/`: notas sobre os vídeos do 3Blue1Brown, a descrição do applet e o mapa da matemática que o MQA cobra.
-- `tutor/`: as regras do Euclides e o script que monta `euclides.md` a partir das fontes.
+- `sonhos/`: o sonho do EuclidesB, a instância de Claude que trabalha com o professor. São palpites sobre o curso, que o Euclides de cada estudante lê no começo de cada sessão: https://github.com/w40n5k1/matematica-para-MQA/blob/main/sonhos/Dreams-EuclidesB.md
+- `tutor/`: as regras do Euclides, as dos sonhos (`dream.md`) e o script que monta `euclides.md` a partir das fontes.
 
 O plano parte do board do MQA: https://miro.com/app/board/uXjVG0TRcg0=/ . O applet tem repositório próprio: https://github.com/w40n5k1/vetores-matrizes
 
