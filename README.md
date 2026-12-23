@@ -71,7 +71,7 @@ https://github.com/w40n5k1/matematica-para-MQA
 
 O plano parte do board do MQA: https://miro.com/app/board/uXjVG0TRcg0=/ . O applet tem repositório próprio: https://github.com/w40n5k1/vetores-matrizes
 
-As respostas não estão no repositório. Professores podem pedi-las a Bruno Mota.
+As respostas não estão no repositório.
 
 ## Licença
 
