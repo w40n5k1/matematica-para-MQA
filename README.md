@@ -1,35 +1,57 @@
 # Matemática para o MQA
 
-Um curso preparatório: a matemática necessária para cursar Introdução à Mecânica Quântica (MQA), no Instituto de Física da UFRJ. Serve a estudantes de qualquer área. O [board do MQA](https://miro.com/app/board/uXjVG0TRcg0=/) é a base do plano.
+Este é um curso preparatório para Introdução à Mecânica Quântica (MQA), do Instituto de Física da UFRJ, aberto a estudantes de qualquer área. Você estuda no seu ritmo, com vídeos curtos, um applet interativo e listas de exercícios em que há mais conceito do que conta. Nada vale nota. Dois tutores acompanham você: um professor e o Euclides, um tutor de inteligência artificial que você cria no Claude, seguindo os passos abaixo. O Euclides tira dúvidas, dá pistas e confere o que você fez, sem entregar as respostas, e mantém o professor a par do seu progresso.
 
 Prof. Bruno Mota, metaBIO, IF/UFRJ.
 
-## Por onde começar
+## Crie o seu Euclides
 
-1. **Lista 0, um laboratório no plano.** Abra o applet [Matrizes e Vetores no plano](https://w40n5k1.github.io/vetores-matrizes/) e faça a [Lista 0](listas/lista0/lista0.pdf) com ele. Não é preciso ter visto nenhum vídeo antes.
-2. **Lista 1, vetores, combinações lineares e base.** Assista aos vídeos 1 e 2 da série [Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab), do canal 3Blue1Brown (vinte minutos no total), e faça a [Lista 1](listas/lista1/lista1.pdf).
+Você precisa de uma conta no [Claude](https://claude.ai) e de uma conta Google. Use a mesma conta Google em todos os passos. Os nomes dos botões podem variar um pouco com o idioma e a versão.
 
-As listas 0 e 1 são recomendadas a todos, inclusive a quem já sabe álgebra linear: constroem a intuição geométrica e fixam a linguagem do resto do curso. Das listas seguintes, à medida que saírem, pule em parte ou por inteiro o que você já conhece.
+**1. A pasta no Google Drive.** É por ela que você, o Euclides e o professor trocam arquivos.
 
-Faça as listas no seu ritmo. Nas partes marcadas «No applet», escreva a sua previsão antes de olhar.
+- *Se o professor já criou a sua pasta*, ela está em «Compartilhados comigo», no seu [Google Drive](https://drive.google.com), com o nome «Euclides MQA - » e o seu nome. Vá ao passo 2.
+- *Se não criou*, crie você:
+  1. No [Google Drive](https://drive.google.com), clique em «Novo» e em «Nova pasta». Dê à pasta o nome `Euclides MQA - Seu Nome`, com o seu nome no lugar.
+  2. Clique na pasta com o botão direito e escolha «Compartilhar».
+  3. Escreva o e-mail do professor, deixe a permissão em «Editor» e envie.
 
-## O seu tutor
+**2. O arquivo do Euclides.** Abra [`euclides.md`](euclides.md) e clique em «Download raw file», acima do texto, à direita. O arquivo vai para o seu computador.
 
-O Euclides é um tutor que você monta no [Claude](https://claude.ai). Ele tira dúvidas, dá pistas e confere o que você fez, em vez de entregar as respostas.
+**3. O Projeto no Claude.**
 
-1. Baixe o arquivo [`euclides.md`](euclides.md): na página dele, use o botão «Download raw file», acima do texto, à direita.
-2. No claude.ai, crie um Projeto, ponha o arquivo nele e cole nas instruções do Projeto:
+1. Em [claude.ai](https://claude.ai), abra «Projects», no menu à esquerda, e clique em «New project». Dê o nome que quiser, por exemplo «Matemática para o MQA». Se aparecer a opção «Project coordinator», deixe-a desligada.
+2. Na página do Projeto, clique no «+» dos arquivos e ponha ali o `euclides.md`.
+3. Clique no «+» de «Instructions», cole a linha abaixo e salve:
 
    ```
    Você é o Euclides. Siga o arquivo euclides.md.
    ```
 
-3. Ligue o [conector do Google Drive](https://claude.ai/customize/connectors) no Claude. É no Drive que o Euclides guarda o seu caderno, a memória dele entre conversas.
-4. Abra uma conversa no Projeto e diga oi.
+**4. O Drive ligado ao Euclides.** Abra a página de [conectores](https://claude.ai/customize/connectors) do Claude, escolha «Google Drive», conecte e entre com a sua conta Google, a mesma do passo 1. Autorize o acesso que o Google pedir.
 
-Daí em diante, a administração é do Euclides. Ele cria e atualiza o caderno, grava e organiza os arquivos, e mostra a você o que vai gravar. Se quiser mudar algo, diga a ele. Você só cria um arquivo se quiser, para guardar notas suas.
+**5. A primeira instrução.** No Projeto, abra uma conversa. No «+» da caixa de mensagem, veja se o Google Drive está ligado. Então escreva:
 
-**Se um professor acompanha você**, mande a ele o endereço da conta Google que você ligou ao Claude. O professor cria uma pasta para você, e o Euclides a encontra sozinho. Nela ficam o caderno e, a cada lista que você terminar, um relato do Euclides sobre o seu progresso, que ele só grava depois que você aprovar. O professor lê o que está na pasta e responde por lá.
+```
+Oi, Euclides. Vamos começar.
+```
+
+Pronto. Daqui em diante, o Euclides conduz.
+
+## O que acontece depois
+
+Você não precisa decorar nada disto: o Euclides diz a cada momento qual é o próximo passo.
+
+1. **Uma conversa inicial.** Ele encontra a pasta e pergunta de onde você vem, o que já conhece e quando pretende cursar o MQA.
+2. **Lista 0, um laboratório no plano.** Feita com o applet [Matrizes e Vetores no plano](https://w40n5k1.github.io/vetores-matrizes/). [PDF da Lista 0](listas/lista0/lista0.pdf). Não é preciso ter visto nenhum vídeo antes.
+3. **Lista 1, vetores, combinações lineares e base.** Feita depois dos vídeos 1 e 2 da série [Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab), do canal 3Blue1Brown, vinte minutos no total. [PDF da Lista 1](listas/lista1/lista1.pdf).
+4. **As listas seguintes**, à medida que saírem. O que você já conhece, pule, em parte ou por inteiro: basta avisar ao Euclides. As listas 0 e 1 são recomendadas a todos, inclusive a quem já sabe álgebra linear, porque constroem a intuição geométrica e fixam a linguagem do curso.
+
+**Os arquivos são com o Euclides.** Ele cria e atualiza na pasta o seu caderno, que é a memória dele entre conversas, e mostra a você o que vai gravar. Se quiser mudar algo, diga a ele. Você só cria um arquivo se quiser, para guardar notas suas.
+
+**O professor.** A cada lista que você terminar, o Euclides escreve um relato sobre o seu progresso e o grava depois que você aprovar. O professor lê o que está na pasta, inclusive o caderno, e responde por lá. A conversa com o Euclides ele não vê. Você também pode falar com o professor diretamente, quando quiser.
+
+**Sem professor**, o Euclides funciona do mesmo jeito, sem os relatos. Pule o passo 1: ele cria a pasta do caderno no seu Drive, e só você a vê.
 
 ## O que há aqui
 
@@ -43,7 +65,7 @@ Daí em diante, a administração é do Euclides. Ele cria e atualiza o caderno,
 | [`fontes/mqa_mapa.md`](fontes/mqa_mapa.md) | a matemática que o MQA cobra, bloco a bloco |
 | [`fontes/applet.md`](fontes/applet.md) | o que o applet mostra e as matrizes do menu |
 
-O applet tem repositório próprio: [vetores-matrizes](https://github.com/w40n5k1/vetores-matrizes).
+O plano parte do [board do MQA](https://miro.com/app/board/uXjVG0TRcg0=/). O applet tem repositório próprio: [vetores-matrizes](https://github.com/w40n5k1/vetores-matrizes).
 
 As respostas não estão neste repositório. Professores podem pedi-las a Bruno Mota.
 
