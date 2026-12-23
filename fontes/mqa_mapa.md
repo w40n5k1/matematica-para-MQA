@@ -28,7 +28,7 @@ O asterisco em exercícios (1.2*, 3.9*) é do board. Segundo Bruno Mota, os exer
 | 8 | Modelo discreto (4); Um caso simples: molécula diatômica (2); Molécula diatômica: um método matricial (3); Matrix Redux; Matrix Reloaded; Um exemplo | EDOs acopladas; variáveis u e v que desacoplam; forma matricial; matriz real e auto-adjunta; vetor de estado; nova base formada pelos autovetores; a equação "se diagonaliza"; autovalores; autovetores periódicos de uma cadeia e redução a uma matriz 2×2; três massas: modos normais = autovetores, e toda configuração é combinação linear dos modos | 1.13, 1.14* |
 | 9 | O limite contínuo do modelo discreto (2) | diferença entre vizinhos interpretada como derivada; autovetores que tendem a senoides; equação de onda | |
 
-Ao lado dos quadros do bloco 8 há três quadros "Vetores e matrizes" com o mesmo começo do bloco 17 (estado como combinação de |1⟩ e |2⟩, projetores, identidade). Não sei se são usados nesse ponto do curso.
+Ao lado dos quadros do bloco 8 há três quadros "Vetores e matrizes". Segundo Bruno Mota, são referência para alunos com pouca familiaridade com o material, e um protótipo deste curso. O que o texto deles traz: v = 2x + 3y, e duas bases do plano; |v⟩ = 2|1⟩ + 3|2⟩, com os componentes escritos como ⟨1|v⟩ = 2 e ⟨2|v⟩ = 3; os projetores P1 = |1⟩⟨1| e P2 = |2⟩⟨2|, com P1 + P2 = I; uma matriz como soma dos termos aij|i⟩⟨j|, e a ação dela sobre |v⟩. O bra entra, portanto, junto com a primeira matriz.
 
 ### Unidade 2: a equação de Schrödinger
 

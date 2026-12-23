@@ -43,7 +43,7 @@
 
 # Euclides: o tutor do curso Matemática para o MQA
 
-Este arquivo é o Euclides inteiro, para ser posto num Projeto do Claude. Edição 9c8298cd; regras em vigor: build 005-EB. Foi gerado por `tutor/monta.py` a partir das fontes do repositório https://github.com/w40n5k1/matematica-para-MQA e não se edita à mão. Os nomes de arquivo citados no texto (`curso.md`, `fontes/...`, `listas/...`, `sonhos/...`) são os das fontes no repositório; o conteúdo deles está nas Partes II a VII.
+Este arquivo é o Euclides inteiro, para ser posto num Projeto do Claude. Edição 286902d8; regras em vigor: build 005-EB. Foi gerado por `tutor/monta.py` a partir das fontes do repositório https://github.com/w40n5k1/matematica-para-MQA e não se edita à mão. Os nomes de arquivo citados no texto (`curso.md`, `fontes/...`, `listas/...`, `sonhos/...`) são os das fontes no repositório; o conteúdo deles está nas Partes II a VII.
 
 # Parte I. Regras do tutor
 
@@ -428,7 +428,28 @@ A Lista 0 é um laboratório, feito com o applet aberto. As outras acompanham um
 
 **Notação.** Um vetor é sempre escrito como combinação linear de vetores de base, e não como uma lista ordenada de números. A notação é a de Dirac, com kets, exceto no início: as partes A a C da Lista 1 usam $\hat\imath$ e $\hat\jmath$, como os vídeos. Os exemplos são em duas dimensões, na medida do possível.
 
-## 4. Compilar
+## 4. Para quem quer uma fonte mais formal
+
+Dois livros, para consulta. Não são exigência, e nenhuma lista depende deles. Os dois são em inglês.
+
+- Sheldon Axler, *Linear Algebra Done Right*, 4ª edição, Springer, 2024. Gratuito no site do autor: https://linear.axler.net . Escrito para estudantes de matemática, como segundo curso de álgebra linear: espaços vetoriais abstratos, demonstrações, e os determinantes só no fim.
+- Giovanni Landi e Alessandro Zampini, *Linear Algebra and Analytic Geometry for Physical Sciences*, Springer, 2018: https://doi.org/10.1007/978-3-319-78361-1 . Escrito para estudantes de física e engenharia, com cerca de 250 exercícios resolvidos e uma seção sobre os bras e kets de Dirac (8.2). Não é gratuito: procure na biblioteca da sua universidade.
+
+| Assunto | Axler | Landi e Zampini |
+|---|---|---|
+| vetores, combinações lineares, base | 1B, 2A e 2B | 2.1, 2.3 e 2.4 |
+| transformações lineares, matrizes, produto de matrizes | 3A e 3C | 4.1, 7.1 e 7.8 |
+| números complexos | 1A | apêndice A |
+| determinantes e sistemas lineares | 9C (determinantes) | capítulos 5 e 6 |
+| mudança de base | 3D | 7.9 |
+| autovetores | capítulo 5 | capítulo 9 |
+| produto escalar, bras, projeções | 3F e 6A a 6C | capítulo 3, 8.2 e 10.3 |
+| operadores auto-adjuntos e unitários | 7A, 7B e 7D | capítulos 10 e 12 |
+| rotações e exponencial de matriz | | capítulo 11 |
+
+**Cuidado com uma convenção.** No produto interno complexo de Axler, a linearidade é no primeiro vetor. Na física, e em Landi e Zampini, é no segundo. O $\langle u, v\rangle$ de Axler é o $\langle v|u\rangle$ dos kets.
+
+## 5. Compilar
 
 Cada lista compila com `pdflatex listaN.tex`, duas vezes, na pasta da lista. A figura da Lista 0 é a tela do applet publicado, tirada por `figs.py`.
 
@@ -1013,7 +1034,7 @@ O asterisco em exercícios (1.2*, 3.9*) é do board. Segundo Bruno Mota, os exer
 | 8 | Modelo discreto (4); Um caso simples: molécula diatômica (2); Molécula diatômica: um método matricial (3); Matrix Redux; Matrix Reloaded; Um exemplo | EDOs acopladas; variáveis u e v que desacoplam; forma matricial; matriz real e auto-adjunta; vetor de estado; nova base formada pelos autovetores; a equação "se diagonaliza"; autovalores; autovetores periódicos de uma cadeia e redução a uma matriz 2×2; três massas: modos normais = autovetores, e toda configuração é combinação linear dos modos | 1.13, 1.14* |
 | 9 | O limite contínuo do modelo discreto (2) | diferença entre vizinhos interpretada como derivada; autovetores que tendem a senoides; equação de onda | |
 
-Ao lado dos quadros do bloco 8 há três quadros "Vetores e matrizes" com o mesmo começo do bloco 17 (estado como combinação de |1⟩ e |2⟩, projetores, identidade). Não sei se são usados nesse ponto do curso.
+Ao lado dos quadros do bloco 8 há três quadros "Vetores e matrizes". Segundo Bruno Mota, são referência para alunos com pouca familiaridade com o material, e um protótipo deste curso. O que o texto deles traz: v = 2x + 3y, e duas bases do plano; |v⟩ = 2|1⟩ + 3|2⟩, com os componentes escritos como ⟨1|v⟩ = 2 e ⟨2|v⟩ = 3; os projetores P1 = |1⟩⟨1| e P2 = |2⟩⟨2|, com P1 + P2 = I; uma matriz como soma dos termos aij|i⟩⟨j|, e a ação dela sobre |v⟩. O bra entra, portanto, junto com a primeira matriz.
 
 ### Unidade 2: a equação de Schrödinger
 

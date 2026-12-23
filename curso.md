@@ -41,6 +41,27 @@ A Lista 0 é um laboratório, feito com o applet aberto. As outras acompanham um
 
 **Notação.** Um vetor é sempre escrito como combinação linear de vetores de base, e não como uma lista ordenada de números. A notação é a de Dirac, com kets, exceto no início: as partes A a C da Lista 1 usam $\hat\imath$ e $\hat\jmath$, como os vídeos. Os exemplos são em duas dimensões, na medida do possível.
 
-## 4. Compilar
+## 4. Para quem quer uma fonte mais formal
+
+Dois livros, para consulta. Não são exigência, e nenhuma lista depende deles. Os dois são em inglês.
+
+- Sheldon Axler, *Linear Algebra Done Right*, 4ª edição, Springer, 2024. Gratuito no site do autor: https://linear.axler.net . Escrito para estudantes de matemática, como segundo curso de álgebra linear: espaços vetoriais abstratos, demonstrações, e os determinantes só no fim.
+- Giovanni Landi e Alessandro Zampini, *Linear Algebra and Analytic Geometry for Physical Sciences*, Springer, 2018: https://doi.org/10.1007/978-3-319-78361-1 . Escrito para estudantes de física e engenharia, com cerca de 250 exercícios resolvidos e uma seção sobre os bras e kets de Dirac (8.2). Não é gratuito: procure na biblioteca da sua universidade.
+
+| Assunto | Axler | Landi e Zampini |
+|---|---|---|
+| vetores, combinações lineares, base | 1B, 2A e 2B | 2.1, 2.3 e 2.4 |
+| transformações lineares, matrizes, produto de matrizes | 3A e 3C | 4.1, 7.1 e 7.8 |
+| números complexos | 1A | apêndice A |
+| determinantes e sistemas lineares | 9C (determinantes) | capítulos 5 e 6 |
+| mudança de base | 3D | 7.9 |
+| autovetores | capítulo 5 | capítulo 9 |
+| produto escalar, bras, projeções | 3F e 6A a 6C | capítulo 3, 8.2 e 10.3 |
+| operadores auto-adjuntos e unitários | 7A, 7B e 7D | capítulos 10 e 12 |
+| rotações e exponencial de matriz | | capítulo 11 |
+
+**Cuidado com uma convenção.** No produto interno complexo de Axler, a linearidade é no primeiro vetor. Na física, e em Landi e Zampini, é no segundo. O $\langle u, v\rangle$ de Axler é o $\langle v|u\rangle$ dos kets.
+
+## 5. Compilar
 
 Cada lista compila com `pdflatex listaN.tex`, duas vezes, na pasta da lista. A figura da Lista 0 é a tela do applet publicado, tirada por `figs.py`.

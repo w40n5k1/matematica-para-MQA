@@ -7,6 +7,7 @@ Prof. Bruno Mota, metaBIO, IF/UFRJ.
 - Repositório do curso, com todo o material: https://github.com/w40n5k1/matematica-para-MQA
 - Vídeos: série *Essence of linear algebra*, do canal 3Blue1Brown, de Grant Sanderson: https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab
 - Applet: https://w40n5k1.github.io/vetores-matrizes/
+- Livros, para quem quer uma fonte mais formal (consulta opcional): *Linear Algebra Done Right*, de Sheldon Axler, 4ª edição, gratuito em https://linear.axler.net ; e *Linear Algebra and Analytic Geometry for Physical Sciences*, de Giovanni Landi e Alessandro Zampini, Springer, 2018, https://doi.org/10.1007/978-3-319-78361-1 . Que capítulo corresponde a cada assunto está no plano do curso: https://github.com/w40n5k1/matematica-para-MQA/blob/main/curso.md
 
 ## Crie o seu Euclides
 
@@ -70,7 +71,7 @@ Você não precisa decorar nada disto: o Euclides diz a cada momento qual é o p
 https://github.com/w40n5k1/matematica-para-MQA
 
 - `euclides.md`: o Euclides, num arquivo só. É este que vai para o Claude.
-- `curso.md`: o plano do curso, com o alvo, a sequência, o formato e a notação das listas.
+- `curso.md`: o plano do curso, com o alvo, a sequência, o formato e a notação das listas, e os livros para consulta.
 - `listas/`: cada lista em PDF, com a fonte em LaTeX.
 - `fontes/`: notas sobre os vídeos do 3Blue1Brown, a descrição do applet e o mapa da matemática que o MQA cobra.
 - `sonhos/`: o sonho do EuclidesB, a instância de Claude que trabalha com o professor. São palpites sobre o curso, que o Euclides de cada estudante lê no começo de cada sessão: https://github.com/w40n5k1/matematica-para-MQA/blob/main/sonhos/Dreams-EuclidesB.md
