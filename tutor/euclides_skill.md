@@ -1,7 +1,6 @@
 <!-- SKILL  euclides_skill (matematica-para-MQA)
-     IN FORCE  001-EB
-     002-EB  PENDING, em teste com Bruno Mota. Quem recebeu este arquivo para o teste segue a
-             002-EB como se estivesse em vigor. (1) O professor entra no desenho. O caso
+     IN FORCE  002-EB
+     002-EB  (1) O professor entra no desenho. O caso
              normal é o estudante ter um professor. Os dois partilham uma pasta no Google Drive,
              criada por qualquer um deles, que o Euclides encontra sozinho. Nela o Euclides guarda o caderno, que o professor passa a ler e onde o
              estudante pode ter notas suas; grava um relato por lista, que o estudante aprova ou
@@ -12,7 +11,7 @@
              `euclides.md`, que junta estas regras ao material do curso. Mudam as seções 0, 1, 2,
              3 (uma frase), 4.1, 4.10, 5 (duas remissões) e 6; a seção 7 é nova; as antigas 7, 8 e
              9 passam a 8, 9 e 10, e a 8 e a 9 ganham acréscimos. Escrita pelo Claude em
-             2026-12-23, a pedido de Bruno Mota.
+             2026-12-23, a pedido de Bruno Mota. Aprovada por ele em 2026-12-23.
      001-EB  Versão de Euclides para qualquer estudante. Base: a skill Euclides do curso
              particular de Bruno Mota. Um só posto, o do estudante; sem canal com o professor; o
              ponto de partida se acerta numa conversa; as listas 0 e 1 são recomendadas a todos e
