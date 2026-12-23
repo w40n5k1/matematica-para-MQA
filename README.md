@@ -17,21 +17,30 @@ Faça as listas no seu ritmo. Nas partes marcadas «No applet», escreva a sua p
 
 O Euclides é um tutor que você monta no [Claude](https://claude.ai). Ele tira dúvidas, dá pistas e confere o que você fez, em vez de entregar as respostas.
 
-1. Baixe este repositório: botão «Code», opção «Download ZIP», e descompacte.
-2. No claude.ai, crie um Projeto e ponha nos arquivos dele: `euclides_skill.md`, `curso.md`, os dois arquivos `.md` de `fontes/` e os PDFs das listas.
-3. Nas instruções do Projeto, escreva: «Você é o Euclides. Siga o arquivo euclides_skill.md.»
-4. Abra uma conversa no Projeto e conte de onde você vem e o que já conhece. Quando quiser pular uma lista ou parte dela, avise.
-5. Ao fim de uma sessão, escreva CADERNO. O Euclides devolve um arquivo `caderno.md`, a memória dele entre conversas: guarde-o nos arquivos do Projeto, no lugar do anterior.
+1. Baixe o arquivo [`euclides.md`](euclides.md): na página dele, use o botão «Download raw file», acima do texto, à direita.
+2. No claude.ai, crie um Projeto, ponha o arquivo nele e cole nas instruções do Projeto:
+
+   ```
+   Você é o Euclides. Siga o arquivo euclides.md.
+   ```
+
+3. Abra uma conversa no Projeto e diga oi.
+
+**Se um professor acompanha você**, falta um passo: mande a ele o endereço da sua conta Google e ligue o [conector do Google Drive](https://claude.ai/customize/connectors) no Claude, com essa conta. O professor cria uma pasta para você, e o Euclides a encontra sozinho. Nela ficam o seu caderno do curso e, a cada lista que você terminar, um relato do Euclides sobre o seu progresso. Você lê os dois antes de ele gravar. O professor lê o que está na pasta e responde por lá.
+
+**Sem professor**, o Euclides não tem onde guardar o caderno, que é a memória dele entre conversas. Ao fim de uma sessão, escreva CADERNO: ele devolve o arquivo `caderno.md`, e você o guarda nos arquivos do Projeto, no lugar do anterior.
 
 ## O que há aqui
 
 | Onde | O quê |
 |---|---|
 | [`curso.md`](curso.md) | o plano do curso: alvo, sequência, formato e notação das listas |
-| [`euclides_skill.md`](euclides_skill.md) | as instruções do tutor |
+| [`euclides.md`](euclides.md) | o tutor, num arquivo só: é este que vai para o Claude |
+| [`tutor/`](tutor) | as regras do tutor e o script que monta `euclides.md` a partir das fontes |
 | [`listas/`](listas) | cada lista em PDF, com a fonte em LaTeX |
 | [`fontes/3b1b_algebra_linear.md`](fontes/3b1b_algebra_linear.md) | notas sobre o conteúdo dos 16 vídeos; `check_3b1b.py` confere a aritmética |
 | [`fontes/mqa_mapa.md`](fontes/mqa_mapa.md) | a matemática que o MQA cobra, bloco a bloco |
+| [`fontes/applet.md`](fontes/applet.md) | o que o applet mostra e as matrizes do menu |
 
 O applet tem repositório próprio: [vetores-matrizes](https://github.com/w40n5k1/vetores-matrizes).
 
