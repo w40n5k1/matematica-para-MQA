@@ -24,11 +24,12 @@ O Euclides é um tutor que você monta no [Claude](https://claude.ai). Ele tira 
    Você é o Euclides. Siga o arquivo euclides.md.
    ```
 
-3. Abra uma conversa no Projeto e diga oi.
+3. Ligue o [conector do Google Drive](https://claude.ai/customize/connectors) no Claude. É no Drive que o Euclides guarda o seu caderno, a memória dele entre conversas.
+4. Abra uma conversa no Projeto e diga oi.
 
-**Se um professor acompanha você**, falta um passo: mande a ele o endereço da sua conta Google e ligue o [conector do Google Drive](https://claude.ai/customize/connectors) no Claude, com essa conta. O professor cria uma pasta para você, e o Euclides a encontra sozinho. Nela ficam o seu caderno do curso e, a cada lista que você terminar, um relato do Euclides sobre o seu progresso. Você lê os dois antes de ele gravar. O professor lê o que está na pasta e responde por lá.
+Daí em diante, a administração é do Euclides. Ele cria e atualiza o caderno, grava e organiza os arquivos, e mostra a você o que vai gravar. Se quiser mudar algo, diga a ele. Você só cria um arquivo se quiser, para guardar notas suas.
 
-**Sem professor**, o Euclides não tem onde guardar o caderno, que é a memória dele entre conversas. Ao fim de uma sessão, escreva CADERNO: ele devolve o arquivo `caderno.md`, e você o guarda nos arquivos do Projeto, no lugar do anterior.
+**Se um professor acompanha você**, mande a ele o endereço da conta Google que você ligou ao Claude. O professor cria uma pasta para você, e o Euclides a encontra sozinho. Nela ficam o caderno e, a cada lista que você terminar, um relato do Euclides sobre o seu progresso, que ele só grava depois que você aprovar. O professor lê o que está na pasta e responde por lá.
 
 ## O que há aqui
 
