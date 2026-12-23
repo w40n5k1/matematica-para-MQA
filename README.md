@@ -53,6 +53,8 @@ Você não precisa decorar nada disto: o Euclides diz a cada momento qual é o p
 3. **Lista 1, vetores, combinações lineares e base.** Feita depois dos vídeos 1 e 2 da série do 3Blue1Brown, vinte minutos no total: https://www.youtube.com/watch?v=fNk_zzaMoSs e https://www.youtube.com/watch?v=k7RM-ot2NWY . PDF: https://github.com/w40n5k1/matematica-para-MQA/blob/main/listas/lista1/lista1.pdf
 4. **As listas seguintes**, à medida que saírem. O que você já conhece, pule, em parte ou por inteiro: basta avisar ao Euclides. As listas 0 e 1 são recomendadas a todos, inclusive a quem já sabe álgebra linear, porque constroem a intuição geométrica e fixam a linguagem do curso.
 
+**Dois modos de trabalho.** Você pode fazer a lista sozinho, a partir do PDF, e mostrar ao Euclides o que fez; ou fazê-la passo a passo com ele, na conversa, item por item. Escolha no começo de cada lista, e troque quando quiser.
+
 **Os arquivos são com o Euclides.** Ele cria e atualiza na pasta o seu caderno, que é a memória dele entre conversas, e mostra a você o que vai gravar. Se quiser mudar algo, diga a ele. Você só cria um arquivo se quiser, para guardar notas suas.
 
 **O professor.** A cada lista que você terminar, o Euclides escreve um relato sobre o seu progresso e o grava depois que você aprovar. O professor lê o que está na pasta, inclusive o caderno, e responde por lá. A conversa com o Euclides ele não vê. Você também pode falar com o professor diretamente, quando quiser.

@@ -72,12 +72,12 @@ Cada item tem uma parte de previsão ou de explicação e, em geral, uma parte d
 
 \prob{1}{Um vetor como soma de duas setas}
 
-No plano \ex{O vetor $\ket{v}$}, a seta preta é $\ket{v}$, e as duas setas largas e claras são $\ket{x}$ (azul) e $\ket{y}$ (laranja). O menu não importa neste problema.
+No plano \ex{O vetor $\ket{v}$}, a seta com o rótulo $\ket{v}$ é o vetor que você escolhe; ela é preta quando a tela é clara, e branca quando a tela é escura. As duas setas largas e claras são $\ket{x}$ (azul) e $\ket{y}$ (laranja). O menu não importa neste problema.
 
-\iten{1}{Ler os dois números} As setas finas, a azul e a laranja, formam um caminho da origem até a ponta de $\ket{v}$.
+\iten{1}{Ler os dois números} No mesmo plano há duas setas finas, uma depois da outra. A azul parte da origem e tem a direção de $\ket{x}$; a laranja começa na ponta da azul e tem a direção de $\ket{y}$. Chamaremos cada uma delas de \emph{passo}, e as duas, nessa ordem, de \emph{caminho}: quem sai da origem e percorre o passo azul e depois o laranja chega à ponta de $\ket{v}$.
 
 \begin{lab}
-Leve a ponta da seta a $\ket{v} = 2\ket{x} + 1\ket{y}$. Que seta é cada passo do caminho? Leve-a depois a $2\ket{x} - 1{,}5\ket{y}$ e a $-1\ket{x} + 2\ket{y}$. O que acontece com um passo quando o seu número troca de sinal? E quando o número é zero?
+Leve a ponta da seta a $\ket{v} = 2\ket{x} + 1\ket{y}$. Escreva o passo azul como um número vezes $\ket{x}$, e o passo laranja como um número vezes $\ket{y}$. Leve a ponta depois a $2\ket{x} - 1{,}5\ket{y}$ e a $-1\ket{x} + 2\ket{y}$. O que acontece com um passo quando o número que multiplica $\ket{x}$ ou $\ket{y}$ troca de sinal? E quando esse número é zero?
 \end{lab}
 
 \iten{2}{Multiplicar um vetor por um número} Para $\ket{v} = 1\ket{x} + 1{,}5\ket{y}$, preveja os dois números de $2\ket{v}$ e os de $-\ket{v}$. Diga em palavras o que cada multiplicação faz com a seta.
@@ -86,9 +86,9 @@ Leve a ponta da seta a $\ket{v} = 2\ket{x} + 1\ket{y}$. Que seta é cada passo d
 Confira, digitando os números nos quadros de $\ket{v}$.
 \end{lab}
 
-\iten{3}{Todo ponto, um só par de números} Existe alguma seta do plano que não possa ser escrita como $v_x\ket{x} + v_y\ket{y}$? Existe alguma que possa ser escrita assim de duas maneiras diferentes? Justifique com o caminho do item (1.1). É por ter essas duas propriedades que o par $\ket{x}$, $\ket{y}$ é chamado de \emph{base} do plano, e os números $v_x$ e $v_y$, de \emph{coeficientes} de $\ket{v}$ nessa base.
+\iten{3}{Todo ponto, um só par de números} Existe alguma seta do plano que não possa ser escrita como $v_x\ket{x} + v_y\ket{y}$? Existe alguma que possa ser escrita assim de duas maneiras diferentes? Justifique com o caminho de dois passos do item (1.1). É por ter essas duas propriedades que o par $\ket{x}$, $\ket{y}$ é chamado de \emph{base} do plano, e os números $v_x$ e $v_y$, de \emph{coeficientes} de $\ket{v}$ nessa base.
 
-\iten{4}{A ordem dos passos} O applet desenha primeiro o passo azul e depois o laranja. As linhas pontilhadas mostram o caminho na outra ordem. Por que os dois caminhos terminam no mesmo ponto, qualquer que seja $\ket{v}$?
+\iten{4}{A ordem dos passos} No caminho do item (1.1), o passo na direção de $\ket{x}$ vem primeiro, e o passo na direção de $\ket{y}$, depois. As linhas pontilhadas mostram o caminho feito na outra ordem. Por que os dois caminhos terminam no mesmo ponto, qualquer que seja $\ket{v}$?
 
 \prob{2}{O que uma matriz faz}
 
@@ -97,15 +97,15 @@ Neste problema, $A$ é uma regra que leva cada vetor $\ket{v}$ num vetor $\ket{u
 \iten{1}{As colunas} Uma matriz tem quatro números, arrumados em duas colunas.
 
 \begin{lab}
-\ex{Rotação de 90°}. Faça $\ket{v} = \ket{x}$, isto é, $1\ket{x} + 0\ket{y}$, e leia $\ket{u}$; depois faça $\ket{v} = \ket{y}$. Compare cada resultado com as colunas de $A$. Repita com \ex{Cisalhamento} e com \ex{Auto-adjunta (2, 1; 1, 2)}.
+\ex{Rotação de 90°}. Faça $\ket{v} = \ket{x}$, isto é, $1\ket{x} + 0\ket{y}$, e leia os dois números de $\ket{u}$, nos quadros verdes; depois faça $\ket{v} = \ket{y}$ e leia de novo. Compare cada par de números com as colunas de $A$. Repita com \ex{Cisalhamento} e com \ex{Auto-adjunta (2, 1; 1, 2)}.
 \end{lab}
 
 Enuncie a regra: o que cada coluna da matriz guarda?
 
-\iten{2}{Um vetor qualquer} Com \ex{Rotação de 90°} e $\ket{v} = 2\ket{x} + 1\ket{y}$, o plano da direita mostra $\ket{u}$ como o fim de um caminho de dois passos.
+\iten{2}{Um vetor qualquer} Com \ex{Rotação de 90°} e $\ket{v} = 2\ket{x} + 1\ket{y}$, o plano da direita também mostra um caminho de dois passos, agora da origem até a ponta de $\ket{u}$: uma seta fina azul e, a partir da ponta dela, uma seta fina laranja.
 
 \begin{lab}
-Que vetor é cada passo? Compare esse caminho com o do plano de $\ket{v}$: o que os dois têm de igual, e o que têm de diferente? Mude $\ket{v}$ e veja se a comparação se mantém.
+Escreva o passo azul como um número vezes $A\ket{x}$, e o passo laranja como um número vezes $A\ket{y}$. Compare esse caminho com o que leva à ponta de $\ket{v}$, no plano do meio: o que os dois têm de igual, e o que têm de diferente? Mude $\ket{v}$ e veja se a comparação se mantém.
 \end{lab}
 
 Complete: $\ket{u} = (\,\cdot\,)\,A\ket{x} + (\,\cdot\,)\,A\ket{y}$. Esta é a regra central da lista, e vale para toda matriz: \emph{cada coeficiente de $\ket{v}$ multiplica a coluna correspondente de $A$}. Confira com o painel \ex{O resultado, termo a termo}.
@@ -138,7 +138,9 @@ Junte os termos em $\ket{x}$ e os termos em $\ket{y}$ e mostre que os coeficient
 
 \prob{3}{Uma galeria de matrizes}
 
-Para cada família do menu, três perguntas. O comprimento do vetor muda? Há vetores que ficam na própria reta (o applet avisa, sob o plano da direita: \ex{$\ket{u}$ está na reta de $\ket{v}$})? O que acontece quando a matriz é aplicada duas vezes (botão \ex{usar $\ket{u}$ como novo $\ket{v}$})?
+A \emph{reta de um vetor} é a reta que passa pela origem e pela ponta dele. Dizemos que uma matriz mantém $\ket{v}$ na própria reta quando $\ket{u} = A\ket{v}$ é um número vezes $\ket{v}$; o applet avisa, sob o plano da direita: \ex{$\ket{u}$ está na reta de $\ket{v}$}.
+
+Para cada família do menu, três perguntas. O comprimento do vetor muda? Há vetores que ficam na própria reta? O que acontece quando a matriz é aplicada duas vezes (botão \ex{usar $\ket{u}$ como novo $\ket{v}$})?
 
 \iten{1}{Reflexões} Um espelho deitado sobre o eixo $x$ leva cada seta na sua imagem. Preveja para onde ele leva $\ket{x}$ e $\ket{y}$ e escreva a matriz.
 
@@ -151,18 +153,18 @@ Para um espelho sobre uma reta qualquer que passa pela origem: onde estão os ve
 \iten{2}{Rotações} Girar o plano de um ângulo $\theta$ em torno da origem também é uma regra linear.
 
 \begin{lab}
-\ex{Rotação de um ângulo $\theta$}, com $\theta = 30^\circ$. Para três vetores diferentes, leia os comprimentos de $\ket{v}$ e de $\ket{u}$ e o ângulo de um ao outro. Há algum vetor, além do nulo, que fique na própria reta? Quantas aplicações trazem $\ket{v}$ de volta?
+\ex{Rotação de um ângulo $\theta$}, com $\theta = 30^\circ$. Para três vetores diferentes, leia os comprimentos de $\ket{v}$ e de $\ket{u}$ e o ângulo de um ao outro. Há algum vetor, além do nulo, que fique na própria reta? Quantas vezes seguidas é preciso aplicar a rotação para que o resultado seja de novo o $\ket{v}$ do começo?
 \end{lab}
 
 Para quais valores de $\theta$ existem vetores que ficam na própria reta? Que matriz do menu desfaz a rotação de $30^\circ$?
 
-\iten{3}{Projeções} A projeção no eixo $x$ leva cada seta na sua sombra sobre o eixo, com a luz vindo de cima.
+\iten{3}{Projeções} A projeção no eixo $x$ leva cada seta na sua sombra sobre esse eixo, com a luz perpendicular a ele.
 
 \begin{lab}
 \ex{Projeção no eixo x}. Para onde vão $\ket{x}$ e $\ket{y}$? Encontre dois vetores diferentes com o mesmo $\ket{u}$. Aplique a matriz duas vezes: o que muda na segunda aplicação? Que vetores ficam na própria reta, e multiplicados por qual número?
 \end{lab}
 
-Existe matriz que desfaça a projeção? Por fim, para um mesmo $\ket{v}$, some o resultado de \ex{Projeção no eixo x} com o de \ex{Projeção no eixo y}. Compare com o caminho do Problema 1 e explique.
+Existe matriz que desfaça a projeção? Por fim, para um mesmo $\ket{v}$, some o resultado de \ex{Projeção no eixo x} com o de \ex{Projeção no eixo y}. Compare as duas parcelas dessa soma com os dois passos do item (1.1) e explique o que encontrou.
 
 \iten{4}{Matrizes auto-adjuntas} São as que têm os dois números fora da diagonal iguais, $A_{xy} = A_{yx}$.
 
@@ -186,7 +188,7 @@ Os dois resultados coincidem? Encontre no menu duas matrizes diferentes para as 
 \begin{center}\small\renewcommand{\arraystretch}{1.25}
 \begin{tabularx}{\textwidth}{|l|Y{0.8}|Y{1.4}|Y{0.8}|Y{1.0}|}
 \hline
- & O comprimento se conserva? & Quais retas ficam no lugar, e com que números? & A matriz pode ser desfeita? & O que dá aplicá-la duas vezes? \\ \hline
+ & O comprimento se conserva? & Que vetores ficam na própria reta, e multiplicados por que número? & A matriz pode ser desfeita? & O que dá aplicá-la duas vezes? \\ \hline
 \casa{Reflexões} & & & & \\ \hline
 \casa{Rotações} & & & & \\ \hline
 \casa{Projeções} & & & & \\ \hline
