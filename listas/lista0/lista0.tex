@@ -1,0 +1,212 @@
+% By Bruno Mota - METAbio
+% Lista 0.
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}   % o sinal de menos dos nomes do menu do applet
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[brazil]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[a4paper,margin=2.3cm,headheight=14pt]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{parskip}
+\setlength{\parskip}{3pt}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\captionsetup{font=small}
+\usepackage{needspace}
+\usepackage{tabularx}
+\usepackage[breakable,skins]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+\titlespacing{\section}{0pt}{10pt}{2pt}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{IF/UFRJ - Matemática para a Mecânica Quântica - 2027}
+\rhead{Lista 0}
+\cfoot{\thepage}
+
+\definecolor{lab}{HTML}{1f5fa8}
+\definecolor{labfundo}{HTML}{F1F5FA}
+% Macros: prob (um problema, com numero e titulo), iten (um item, com numero e titulo) e o ambiente lab (o que se faz no applet).
+% Numeracao: so numeros.  \iten{4}{...} dentro de \prob{2}{...} imprime (2.4).
+\newcommand{\prob}[2]{\gdef\patual{#1}\section{#1. #2}}
+\newcommand{\iten}[2]{\par\needspace{4\baselineskip}\vspace{7pt}\noindent\textbf{(\patual.#1)\enspace #2.}\enspace}
+\newtcolorbox{lab}{enhanced, breakable, frame hidden, colback=labfundo, boxrule=0pt, arc=0pt,
+  borderline west={2pt}{0pt}{lab}, left=8pt, right=6pt, top=3pt, bottom=3pt,
+  before skip=5pt, after skip=3pt, fontupper=\small,
+  before upper={\textbf{\color{lab}No applet.}\enspace}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+% A tabela do item (3.6): Y{f} e uma coluna de largura proporcional a f, com o texto alinhado a esquerda;
+% \casa{nome} poe o nome da linha no alto e abre a altura de uma linha a ser preenchida a mao.
+\newcolumntype{Y}[1]{>{\hsize=#1\hsize\raggedright\arraybackslash}X}
+\newcommand{\casa}[1]{\textbf{#1}\rule[-1.6cm]{0pt}{2cm}}
+\newcommand{\ex}[1]{«#1»}
+% Onde o applet esta: publicado pelo GitHub Pages, a partir do repositorio w40n5k1/vetores-matrizes.
+\newcommand{\ondeapplet}{\url{https://w40n5k1.github.io/vetores-matrizes/}}
+
+\title{\bfseries Setas, números e matrizes: um laboratório no plano}
+\author{Prof. Bruno Mota}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+\vspace{-2.4em}
+
+Esta lista deve ser feita com o applet \ex{Matrizes e Vetores no plano} aberto. Ele é o nosso laboratório, e abre num navegador, no endereço \ondeapplet. Não é preciso ter visto nenhum vídeo antes.
+
+Cada item tem uma parte de previsão ou de explicação e, em geral, uma parte de observação, destacada em azul. Nesta, escolha no menu a matriz indicada entre aspas e use os quadros da equação do alto, ou arraste a seta no plano, para escolher o vetor. Faça sempre a previsão antes de olhar, e responda com frases completas.
+
+\textbf{Notação.} O applet escreve um vetor como $\ket{v}$ (lê-se \ex{ket v}). Por ora, $\ket{v}$ é apenas o nome de uma seta que parte da origem do plano; a notação é a da mecânica quântica, e por isso a adotamos desde já. As setas $\ket{x}$ e $\ket{y}$ têm comprimento 1 e apontam ao longo dos dois eixos. Um número ao lado de uma seta multiplica o seu comprimento: $2\ket{x}$ é a seta $\ket{x}$ esticada ao dobro, e $-\ket{x}$ é $\ket{x}$ virada ao contrário. Somar duas setas é pôr a cauda da segunda na ponta da primeira.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figs/applet.png}
+\caption{O applet. No alto, à esquerda, a equação $A\ket{v} = \ket{u}$, com um quadro para cada número; abaixo dela, o menu de matrizes e as fórmulas. No plano do meio, $\ket{v}$; no da direita, $\ket{u}$.}
+\end{figure}
+
+\prob{1}{Um vetor como soma de duas setas}
+
+No plano \ex{O vetor $\ket{v}$}, a seta preta é $\ket{v}$, e as duas setas largas e claras são $\ket{x}$ (azul) e $\ket{y}$ (laranja). O menu não importa neste problema.
+
+\iten{1}{Ler os dois números} As setas finas, a azul e a laranja, formam um caminho da origem até a ponta de $\ket{v}$.
+
+\begin{lab}
+Leve a ponta da seta a $\ket{v} = 2\ket{x} + 1\ket{y}$. Que seta é cada passo do caminho? Leve-a depois a $2\ket{x} - 1{,}5\ket{y}$ e a $-1\ket{x} + 2\ket{y}$. O que acontece com um passo quando o seu número troca de sinal? E quando o número é zero?
+\end{lab}
+
+\iten{2}{Multiplicar um vetor por um número} Para $\ket{v} = 1\ket{x} + 1{,}5\ket{y}$, preveja os dois números de $2\ket{v}$ e os de $-\ket{v}$. Diga em palavras o que cada multiplicação faz com a seta.
+
+\begin{lab}
+Confira, digitando os números nos quadros de $\ket{v}$.
+\end{lab}
+
+\iten{3}{Todo ponto, um só par de números} Existe alguma seta do plano que não possa ser escrita como $v_x\ket{x} + v_y\ket{y}$? Existe alguma que possa ser escrita assim de duas maneiras diferentes? Justifique com o caminho do item (1.1). É por ter essas duas propriedades que o par $\ket{x}$, $\ket{y}$ é chamado de \emph{base} do plano, e os números $v_x$ e $v_y$, de \emph{coeficientes} de $\ket{v}$ nessa base.
+
+\iten{4}{A ordem dos passos} O applet desenha primeiro o passo azul e depois o laranja. As linhas pontilhadas mostram o caminho na outra ordem. Por que os dois caminhos terminam no mesmo ponto, qualquer que seja $\ket{v}$?
+
+\prob{2}{O que uma matriz faz}
+
+Neste problema, $A$ é uma regra que leva cada vetor $\ket{v}$ num vetor $\ket{u} = A\ket{v}$, e a \emph{matriz} é a tabela de quatro números com que o applet a descreve. No applet, $\ket{u}$ é a seta verde do plano da direita, e os seus coeficientes estão nos dois quadros verdes da equação.
+
+\iten{1}{As colunas} Uma matriz tem quatro números, arrumados em duas colunas.
+
+\begin{lab}
+\ex{Rotação de 90°}. Faça $\ket{v} = \ket{x}$, isto é, $1\ket{x} + 0\ket{y}$, e leia $\ket{u}$; depois faça $\ket{v} = \ket{y}$. Compare cada resultado com as colunas de $A$. Repita com \ex{Cisalhamento} e com \ex{Auto-adjunta (2, 1; 1, 2)}.
+\end{lab}
+
+Enuncie a regra: o que cada coluna da matriz guarda?
+
+\iten{2}{Um vetor qualquer} Com \ex{Rotação de 90°} e $\ket{v} = 2\ket{x} + 1\ket{y}$, o plano da direita mostra $\ket{u}$ como o fim de um caminho de dois passos.
+
+\begin{lab}
+Que vetor é cada passo? Compare esse caminho com o do plano de $\ket{v}$: o que os dois têm de igual, e o que têm de diferente? Mude $\ket{v}$ e veja se a comparação se mantém.
+\end{lab}
+
+Complete: $\ket{u} = (\,\cdot\,)\,A\ket{x} + (\,\cdot\,)\,A\ket{y}$. Esta é a regra central da lista, e vale para toda matriz: \emph{cada coeficiente de $\ket{v}$ multiplica a coluna correspondente de $A$}. Confira com o painel \ex{O resultado, termo a termo}.
+
+\iten{3}{Prever antes de olhar} Para \ex{Auto-adjunta (2, 1; 1, 2)} e $\ket{v} = 1\ket{x} - 2\ket{y}$, calcule $\ket{u}$ no papel pela regra do item (2.2).
+
+\begin{lab}
+Só então confira.
+\end{lab}
+
+\iten{4}{Duas consequências da regra} Mostre, a partir da regra do item (2.2), que para qualquer matriz $A$: (i) $A\bigl(2\ket{v}\bigr) = 2\,A\ket{v}$; (ii) $A\bigl(\ket{v_1} + \ket{v_2}\bigr) = A\ket{v_1} + A\ket{v_2}$. Uma regra com essas duas propriedades é chamada de \emph{transformação linear}. A matriz é a representação de uma transformação linear numa base escolhida: as suas colunas dizem para onde vão os vetores dessa base, escritos na mesma base. A transformação não depende da tabela; escolhida outra base, a mesma transformação é representada por outra matriz.
+
+\begin{lab}
+\ex{Cisalhamento}. Verifique (ii) com $\ket{v_1} = 1\ket{x} + 1\ket{y}$ e $\ket{v_2} = 1\ket{x} - 2\ket{y}$: leia $A\ket{v_1}$, $A\ket{v_2}$ e $A\bigl(\ket{v_1} + \ket{v_2}\bigr)$.
+\end{lab}
+
+\iten{5}{O que nenhuma matriz faz} Use o item (2.4) para decidir, sem o applet: existe matriz que leve o vetor nulo num vetor diferente do nulo? Existe matriz que leve $\ket{x}$ em $\ket{y}$ e, ao mesmo tempo, $2\ket{x}$ em $\ket{x}$?
+
+\iten{6}{Construir uma matriz} Sem usar o menu: que matriz leva $\ket{x}$ em $\ket{y}$ e $\ket{y}$ em $\ket{x}$? Que matriz leva todo vetor no seu dobro?
+
+\begin{lab}
+Digite os quatro números de cada uma e teste com dois vetores. O que cada uma faz com o plano?
+\end{lab}
+
+\iten{7}{A regra do colégio} Chame os quatro números da matriz de $A_{xx}$, $A_{xy}$ (primeira linha) e $A_{yx}$, $A_{yy}$ (segunda linha). A regra do item (2.2) dá
+\[
+\ket{u} = v_x\bigl(A_{xx}\ket{x} + A_{yx}\ket{y}\bigr) + v_y\bigl(A_{xy}\ket{x} + A_{yy}\ket{y}\bigr).
+\]
+Junte os termos em $\ket{x}$ e os termos em $\ket{y}$ e mostre que os coeficientes de $\ket{u}$ são $u_x = A_{xx}v_x + A_{xy}v_y$ e $u_y = A_{yx}v_x + A_{yy}v_y$. É a regra \ex{linha vezes coluna} do colégio. Qual das duas formas, a das colunas ou a das linhas, deixa mais claro o que a matriz faz com o plano?
+
+\prob{3}{Uma galeria de matrizes}
+
+Para cada família do menu, três perguntas. O comprimento do vetor muda? Há vetores que ficam na própria reta (o applet avisa, sob o plano da direita: \ex{$\ket{u}$ está na reta de $\ket{v}$})? O que acontece quando a matriz é aplicada duas vezes (botão \ex{usar $\ket{u}$ como novo $\ket{v}$})?
+
+\iten{1}{Reflexões} Um espelho deitado sobre o eixo $x$ leva cada seta na sua imagem. Preveja para onde ele leva $\ket{x}$ e $\ket{y}$ e escreva a matriz.
+
+\begin{lab}
+\ex{Reflexão no eixo x}. Confira. Encontre todos os vetores com $\ket{u} = \ket{v}$ e todos os vetores com $\ket{u} = -\ket{v}$. Aplique a matriz duas vezes. Repita tudo com \ex{Reflexão na reta y = x}.
+\end{lab}
+
+Para um espelho sobre uma reta qualquer que passa pela origem: onde estão os vetores que não mudam, onde estão os que trocam de sinal, e que ângulo fazem uns com os outros?
+
+\iten{2}{Rotações} Girar o plano de um ângulo $\theta$ em torno da origem também é uma regra linear.
+
+\begin{lab}
+\ex{Rotação de um ângulo $\theta$}, com $\theta = 30^\circ$. Para três vetores diferentes, leia os comprimentos de $\ket{v}$ e de $\ket{u}$ e o ângulo de um ao outro. Há algum vetor, além do nulo, que fique na própria reta? Quantas aplicações trazem $\ket{v}$ de volta?
+\end{lab}
+
+Para quais valores de $\theta$ existem vetores que ficam na própria reta? Que matriz do menu desfaz a rotação de $30^\circ$?
+
+\iten{3}{Projeções} A projeção no eixo $x$ leva cada seta na sua sombra sobre o eixo, com a luz vindo de cima.
+
+\begin{lab}
+\ex{Projeção no eixo x}. Para onde vão $\ket{x}$ e $\ket{y}$? Encontre dois vetores diferentes com o mesmo $\ket{u}$. Aplique a matriz duas vezes: o que muda na segunda aplicação? Que vetores ficam na própria reta, e multiplicados por qual número?
+\end{lab}
+
+Existe matriz que desfaça a projeção? Por fim, para um mesmo $\ket{v}$, some o resultado de \ex{Projeção no eixo x} com o de \ex{Projeção no eixo y}. Compare com o caminho do Problema 1 e explique.
+
+\iten{4}{Matrizes auto-adjuntas} São as que têm os dois números fora da diagonal iguais, $A_{xy} = A_{yx}$.
+
+\begin{lab}
+\ex{Auto-adjunta (2, 1; 1, 2)}. Procure os vetores que ficam na própria reta. Quantas retas há, que número multiplica os vetores de cada uma, e que ângulo elas fazem entre si? Repita com \ex{Auto-adjunta (1, 2; 2, 1)} e com \ex{Auto-adjunta (2, 2; 2, −1)}; nesta, as retas não são as diagonais. Compare com \ex{Cisalhamento}, que não é auto-adjunta.
+\end{lab}
+
+As reflexões e as projeções dos itens (3.1) e (3.3) são auto-adjuntas? E as rotações? Enuncie, como conjectura, o que os seus resultados sugerem sobre as retas das matrizes auto-adjuntas.
+
+\iten{5}{A ordem importa} Comece com $\ket{v} = 2\ket{x} + 1\ket{y}$.
+
+\begin{lab}
+Aplique \ex{Reflexão no eixo x}, use $\ket{u}$ como novo $\ket{v}$ e aplique \ex{Rotação de 90°}. Anote o resultado. Recomece e aplique as duas na ordem inversa.
+\end{lab}
+
+Os dois resultados coincidem? Encontre no menu duas matrizes diferentes para as quais a ordem não importa, e diga por quê. Na mecânica quântica as grandezas físicas são representadas por matrizes, e é do fato de a ordem importar que sai o princípio da incerteza.
+
+\iten{6}{Resumo} Preencha a tabela.
+
+\vspace{2pt}
+\begin{center}\small\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{|l|Y{0.8}|Y{1.4}|Y{0.8}|Y{1.0}|}
+\hline
+ & O comprimento se conserva? & Quais retas ficam no lugar, e com que números? & A matriz pode ser desfeita? & O que dá aplicá-la duas vezes? \\ \hline
+\casa{Reflexões} & & & & \\ \hline
+\casa{Rotações} & & & & \\ \hline
+\casa{Projeções} & & & & \\ \hline
+\casa{Auto-adjuntas} & & & & \\ \hline
+\end{tabularx}
+\end{center}
+\vspace{3pt}
+
+Os vetores que uma matriz mantém na própria reta chamam-se \emph{autovetores}, e os números que os multiplicam, \emph{autovalores}. Você acaba de encontrá-los para uma dezena de matrizes sem resolver nenhuma equação. Eles voltam no vídeo 14 e não saem mais do curso.
+
+\begin{lab}
+Ligue a opção \ex{mostrar os autovetores de $A$} e confira a sua tabela, matriz por matriz. O applet desenha os autovetores com comprimento 1, $\ket{e_1}$ e $\ket{e_2}$, e chama os autovalores de $\lambda_1$ e $\lambda_2$.
+\end{lab}
+
+\iten{7}{Montar uma matriz pelos autovetores} Com a opção do item (3.6) ligada, os autovetores de uma matriz auto-adjunta podem ser arrastados pela ponta: no plano de $\ket{v}$ eles giram, e no plano de $\ket{u}$ os autovalores mudam. A matriz acompanha.
+
+\begin{lab}
+\ex{Auto-adjunta (2, 1; 1, 2)}. No plano da direita, arraste a ponta de $3\ket{e_1}$ até que $\lambda_1 = 1$. Que matriz aparece nos quadros? Gire agora os autovetores no plano da esquerda: a matriz muda? Faça em seguida $\lambda_2 = -1$ e gire de novo; depois $\lambda_2 = 0$.
+\end{lab}
+
+Explique o primeiro resultado. Que famílias do menu você percorreu ao girar os autovetores com $\lambda_2 = -1$ e com $\lambda_2 = 0$? Complete: uma matriz auto-adjunta do plano fica determinada por \dots
+
+\end{document}

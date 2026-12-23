@@ -1,0 +1,153 @@
+% By Bruno Mota - METAbio
+% Lista 1.
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[brazil]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[a4paper,margin=2.3cm,headheight=14pt]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{parskip}
+\setlength{\parskip}{3pt}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\captionsetup{font=small}
+\usepackage{needspace}
+\usepackage[breakable,skins]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+\titlespacing{\section}{0pt}{10pt}{2pt}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{IF/UFRJ - Matemática para a Mecânica Quântica - 2027}
+\rhead{Lista 1}
+\cfoot{\thepage}
+
+\definecolor{lab}{HTML}{1f5fa8}
+\definecolor{labfundo}{HTML}{F1F5FA}
+% Macros: parte (uma das cinco partes da lista), q (uma questao, com rotulo e titulo) e iten (um item da questao).
+% Numeracao: letra so para a parte; questoes e itens levam numeros.  \iten{2} dentro de \q{C4}{...} imprime (C4.2).
+% O titulo ganha um ponto final; \q[]{C2}{...} suprime o ponto quando o titulo ja termina em interrogacao.
+\newcommand{\parte}[2]{\section{Parte #1. #2}}
+\newcommand{\q}[3][.]{\par\needspace{3\baselineskip}\vspace{7pt}\gdef\qatual{#2}\noindent\textbf{(#2)\enspace #3#1}\enspace}
+\newcommand{\iten}[1]{\par\vspace{2pt}\noindent\hspace{1.2em}\textbf{(\qatual.#1)}\enspace}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\ii}{\hat\imath}
+\newcommand{\jj}{\hat\jmath}
+\newcommand{\ex}[1]{«#1»}
+
+\title{\bfseries Vetores, combinações lineares e base}
+\author{Prof. Bruno Mota}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+\vspace{-2.4em}
+
+Esta lista acompanha os vídeos 1 (\emph{Vectors}) e 2 (\emph{Linear combinations, span, and basis vectors}) da série \emph{Essence of linear algebra}, do canal 3Blue1Brown: vinte minutos no total. Assista aos dois antes de começar.
+
+\url{https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab}
+
+As listas do curso têm sempre as mesmas cinco partes. A parte A confere se os vídeos foram vistos com atenção. A parte B treina as poucas contas de que o assunto precisa. A parte C, a mais importante, é de conceito: explicar, mostrar, decidir. A parte D leva o assunto para o contexto e a notação do curso de Mecânica Quântica (MQA). A parte E, opcional, é para o computador.
+
+\textbf{Notação.} Os vídeos escrevem um vetor como uma coluna de números. Aqui um vetor é sempre escrito como combinação dos vetores de base: a coluna que o vídeo escreve com 2 em cima e 1 embaixo é $\vec p = 2\,\ii + 1\,\jj$. Nas partes A a C os vetores de base são $\ii$ e $\jj$, como nos vídeos. A parte D passa para a notação da mecânica quântica, que é a do applet da Lista 0: $\ket{x}$ no lugar de $\ii$ e $\ket{y}$ no lugar de $\jj$. \ex{Espaço gerado} é o que o vídeo chama de \emph{span}; LI e LD abreviam linearmente independente e linearmente dependente.
+
+Faça no papel, com desenho sempre que o enunciado pedir (papel quadriculado ajuda), e justifique com frases completas: \ex{é LD porque\dots} vale mais do que \ex{LD}.
+
+\parte{A}{Conferência dos vídeos}
+
+\q{A1}{Três maneiras de pensar num vetor} O vídeo 1 apresenta três maneiras de pensar num vetor. Descreva cada uma em uma frase sua. Qual delas a série adota como ponto de partida, e onde fica a cauda das setas nessa convenção?
+
+\q{A2}{Soma e multiplicação por um número} Desenhe $\vec p = 2\,\ii + \jj$ e $\vec q = -\ii + 3\,\jj$ com a cauda na origem.
+\iten{1} Construa $\vec p + \vec q$ pela regra da ponta com a cauda e leia no desenho os coeficientes de $\ii$ e de $\jj$ no resultado.
+\iten{2} Confira somando os coeficientes.
+\iten{3} Desenhe $2\vec p$, $-\vec p$ e $\tfrac12\vec q$, e escreva cada um como combinação de $\ii$ e $\jj$.
+
+\q{A3}{Os números como fatores de escala} No vídeo 2, o que cada um dos dois números de uma coluna faz com $\ii$ e com $\jj$? Desenhe $4\,\ii$, $-3\,\jj$ e a soma $4\,\ii - 3\,\jj$.
+
+\q{A4}{Espaço gerado e dependência linear}
+\iten{1} O espaço gerado por dois vetores do plano pode ser de três tipos. Quais são, e quando ocorre cada um?
+\iten{2} O vídeo dá duas formulações equivalentes do que é um conjunto de vetores linearmente dependente. Enuncie as duas.
+
+\parte{B}{Contas}
+
+Nesta parte e na seguinte, $\vec p = \ii + 2\,\jj$ e $\vec q = 3\,\ii - \jj$.
+
+\q{B1}{Álgebra com vetores}
+\iten{1} Calcule $2\vec p - \vec q$.
+\iten{2} Calcule $3(\vec p + \vec q) - 2(\vec p - \vec q)$ de duas maneiras: primeiro fazendo as contas dentro dos parênteses; depois simplificando a expressão para a forma $\alpha\vec p + \beta\vec q$ antes de substituir $\vec p$ e $\vec q$. Que propriedades da soma e da multiplicação por um número você usou na simplificação?
+
+\q{B2}{Chegar a um ponto com dois vetores} Encontre os números $\alpha$ e $\beta$ tais que $\alpha\vec p + \beta\vec q = 7\,\ii$. Faça o desenho: partindo da origem, quanto se anda ao longo de $\vec p$ e quanto ao longo de $\vec q$?
+
+\q{B3}{O que cada conjunto gera} Para cada conjunto, diga se o espaço gerado é o plano todo, uma reta ou só a origem, e se o conjunto é LI ou LD. Quando for LD, escreva um dos vetores como combinação linear dos outros.
+\iten{1} $\{\vec p,\ \vec q\}$
+\iten{2} $\{\vec p,\ -2\,\ii - 4\,\jj\}$
+\iten{3} $\{\vec p,\ \vec q,\ 7\,\ii\}$
+\iten{4} $\{\vec 0,\ \vec q\}$
+
+\parte{C}{Conceito}
+
+\q{C1}{Para que servem as duas exigências da definição de base} O vídeo 2 termina com uma pergunta: por que faz sentido a definição técnica de base, \ex{um conjunto de vetores linearmente independentes que gera o espaço}? Responda em quatro passos.
+\iten{1} \emph{Gera, mas é LD.} O conjunto $\{\vec p,\ \vec q,\ 7\,\ii\}$ gera o plano. Encontre duas maneiras diferentes de escrever $8\,\ii + 2\,\jj$ como combinação linear dos três vetores. O que isso faz com a ideia de \ex{os coeficientes de um vetor}?
+\iten{2} \emph{É LI, mas não gera.} O conjunto $\{\vec p\}$, de um vetor só, é LI. O que acontece quando se tenta escrever $\vec q$ usando só $\vec p$?
+\iten{3} \emph{LI garante que os coeficientes são únicos.} Mostre que, se $\vec b_1$ e $\vec b_2$ são LI e $\alpha\,\vec b_1 + \beta\,\vec b_2 = \alpha'\,\vec b_1 + \beta'\,\vec b_2$, então $\alpha = \alpha'$ e $\beta = \beta'$.
+\iten{4} Junte os três itens numa frase: para que serve cada uma das duas exigências da definição?
+
+\q[]{C2}{Verdadeiro ou falso?} Justifique com um argumento ou com um contraexemplo. Aqui $\vec r$, $\vec s$ e $\vec t$ são vetores quaisquer.
+\iten{1} Três vetores do plano são sempre LD.
+\iten{2} Dois vetores nunca geram o espaço tridimensional inteiro.
+\iten{3} Se $\vec r$ está no espaço gerado por $\vec s$ e $\vec t$, então $\{\vec r, \vec s, \vec t\}$ é LD.
+\iten{4} Se $\{\vec r, \vec s, \vec t\}$ é LD, então $\vec r$ está no espaço gerado por $\vec s$ e $\vec t$.
+\iten{5} Se $\{\vec s, \vec t\}$ é LI, então $\{\vec s,\ \vec s + \vec t\}$ é LI.
+
+\q{C3}{Por que \ex{linear}} O vídeo 2 ilustra a palavra assim: fixando um dos dois números e deixando o outro variar, a ponta do vetor resultante percorre uma reta.
+\iten{1} Desenhe o conjunto dos pontos $\vec p + \tau\,\vec q$, com $\tau$ percorrendo todos os números reais.
+\iten{2} Essa reta passa pela origem? Justifique.
+\iten{3} Em geral, que relação entre dois vetores $\vec r$ e $\vec s$ faz a reta dos pontos $\vec r + \tau\,\vec s$ passar pela origem?
+
+\q[]{C4}{Uma lista de números é um vetor?} A segunda maneira de pensar do vídeo 1 trata o vetor como uma lista de números. Num dia de campo, uma pesquisadora registra $n_1$ avistamentos de boto-cinza e $n_2$ de golfinho-nariz-de-garrafa, e escreve o registro do dia como $\vec d = n_1\,\hat e_1 + n_2\,\hat e_2$.
+\iten{1} Que registro é $\hat e_1$? E $\hat e_2$?
+\iten{2} O que representam $\vec d + \vec d\,'$, para os registros de dois dias, e $3\,\vec d$?
+\iten{3} Não existe dia com $-2$ avistamentos, de modo que $-\vec d$ não é o registro de dia nenhum. Encontre uma grandeza, construída a partir dos registros, para a qual coeficientes negativos fazem sentido.
+\iten{4} $\hat e_1$ e $\hat e_2$ são LI. Diga o que isso significa em termos de botos e golfinhos.
+
+\parte{D}{Ponte para o MQA}
+
+A partir daqui os vetores de base se chamam $\ket{x}$ e $\ket{y}$ (lê-se \ex{ket x} e \ex{ket y}) e um vetor qualquer se escreve $\ket{a}$. É a notação de Dirac, a do applet da Lista 0 e a de toda a mecânica quântica. O conteúdo é o mesmo: $\ket{x}$ é $\ii$ e $\ket{y}$ é $\jj$. No board do MQA os vetores de base costumam ser numerados, $\ket{1}$ e $\ket{2}$, e é o contexto que diz o que cada um representa.
+
+\q{D1}{Outra base para o plano} Considere os vetores
+\[
+\ket{+} = \frac{1}{\sqrt2}\bigl(\ket{x} + \ket{y}\bigr), \qquad \ket{-} = \frac{1}{\sqrt2}\bigl(\ket{x} - \ket{y}\bigr).
+\]
+No board do MQA eles se chamam $u$ e $v$; aqui esses dois nomes já estão em uso, porque no applet $\ket{v}$ e $\ket{u}$ são o vetor sobre o qual a matriz age e o resultado.
+\iten{1} Desenhe $\ket{x}$, $\ket{y}$, $\ket{+}$ e $\ket{-}$. Pelo teorema de Pitágoras, qual é o comprimento de $\ket{+}$ e o de $\ket{-}$?
+\iten{2} Mostre que $\ket{+}$ e $\ket{-}$ são LI.
+\iten{3} O vetor $\ket{a} = 2\ket{x} + 3\ket{y}$ também se escreve $\ket{a} = \alpha\ket{+} + \beta\ket{-}$. Encontre $\alpha$ e $\beta$ e confira no desenho.
+\iten{4} A seta $\ket{a}$ mudou quando a base mudou? O que mudou?
+
+\q{D2}{Dois modos de uma molécula} Duas massas iguais, ligadas por uma mola, movem-se ao longo de uma reta, a massa 1 à esquerda e a massa 2 à direita. Chame de $x_1$ e $x_2$ o deslocamento de cada massa em relação à sua posição de repouso, positivo para a direita. A configuração da molécula é o vetor
+\[
+\ket{c} = x_1\ket{1} + x_2\ket{2},
+\]
+em que $\ket{1}$ é a configuração \ex{massa 1 deslocada de uma unidade, massa 2 em repouso} e $\ket{2}$ é a configuração análoga para a massa 2. As setas agora não vivem no espaço em que a molécula se move, que é uma reta: cada ponto do plano é uma configuração da molécula. Considere $\ket{m_1} = \ket{1} + \ket{2}$ e $\ket{m_2} = \ket{1} - \ket{2}$.
+\iten{1} Descreva em palavras a configuração da molécula quando $\ket{c}$ é um múltiplo de $\ket{m_1}$, e quando é um múltiplo de $\ket{m_2}$. Em qual dos dois casos a mola muda de comprimento?
+\iten{2} Escreva $3\ket{1} + 1\ket{2}$ como combinação linear de $\ket{m_1}$ e $\ket{m_2}$.
+\iten{3} Faça o mesmo para $x_1$ e $x_2$ quaisquer, e interprete fisicamente cada um dos dois coeficientes.
+\iten{4} Por que $\{\ket{m_1}, \ket{m_2}\}$ é uma base do plano das configurações?
+
+\parte{E}{No computador (opcional)}
+
+Esta parte é sempre opcional, e não exige saber programar. Descreva a um assistente de IA, como o Claude, em português, o que você quer calcular ou desenhar, e peça o programa em Python para rodar no Google Colab (\url{https://colab.research.google.com}), que funciona no navegador, sem instalar nada, com uma conta Google. Cole o programa numa célula e aperte Shift+Enter. Duas regras: antes de acreditar numa saída, confira um caso que você sabe fazer à mão; e peça ao assistente que explique toda linha que você não entender. O caderno fica guardado no seu Google Drive e pode ser compartilhado por um link.
+
+\q{E1}{A grade de dois vetores} Peça um programa que desenhe os pontos $\sigma\,\vec p + \tau\,\vec q$ para $\sigma$ e $\tau$ inteiros entre $-3$ e $3$, com $\vec p$ e $\vec q$ fáceis de trocar.
+\iten{1} Rode com $\vec p = \ii + 2\,\jj$ e $\vec q = 3\,\ii - \jj$. Localize na figura o ponto de (B2) e confira os valores de $\sigma$ e $\tau$.
+\iten{2} Troque $\vec q$ por $-2\,\ii - 4\,\jj$. O que acontece com a grade, e por quê?
+\iten{3} Volte ao $\vec q$ original e faça $\sigma$ e $\tau$ variarem em passos de $0{,}1$. O que a figura passa a mostrar?
+
+\end{document}
