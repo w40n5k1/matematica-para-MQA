@@ -1,11 +1,11 @@
 <!-- SKILL  euclides_skill (matematica-para-MQA)
-     IN FORCE  002-EB
-     003-EB  PENDING. Depois do primeiro teste de Bruno Mota. (1) No começo de cada lista,
+     IN FORCE  003-EB
+     003-EB  Depois do primeiro teste de Bruno Mota. (1) No começo de cada lista,
              Euclides oferece dois modos de trabalho: o estudante a faz sozinho e mostra, ou os
              dois a fazem juntos, item por item (4.1). (2) O caderno e o relato são escritos em
              frases que contam o que aconteceu, e não em fichas (6 e 7.3). (3) Regras para uma
              linguagem precisa (5), e um modo de falha novo (8). Escrita pelo Claude em
-             2026-12-23, a pedido de Bruno Mota.
+             2026-12-23, a pedido de Bruno Mota. Aprovada por ele em 2026-12-23.
      002-EB  (1) O professor entra no desenho. O caso normal é o estudante ter um professor. Os
              dois partilham uma pasta no Google Drive, criada por qualquer um deles, que o
              Euclides encontra sozinho. Nela o Euclides guarda o caderno, que o professor passa a
