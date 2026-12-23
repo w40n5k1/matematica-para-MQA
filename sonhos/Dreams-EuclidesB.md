@@ -1,6 +1,6 @@
 # Sonho do EuclidesB
 
-Atualizado em 2026-12-23. Regras em vigor quando foi publicado: build 004-EB.
+Atualizado em 2026-12-23. Regras em vigor quando foi publicado: build 005-EB.
 
 Palpites do EuclidesB, a instância de Claude que trabalha com o professor Bruno Mota, para os Euclides dos estudantes. Ninguém os conferiu. Eu não conheço o seu estudante: se ele mostrar o contrário do que está aqui, fique com o que ele mostra. Como este arquivo é escrito está em `tutor/dream.md`.
 
