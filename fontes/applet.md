@@ -1,6 +1,6 @@
 # O applet «Matrizes e Vetores no plano»
 
-Descrição do applet, para quem ajuda um estudante a usá-lo. O applet está em https://w40n5k1.github.io/vetores-matrizes/ . O texto abaixo é cópia de trechos do README do repositório do applet, https://github.com/w40n5k1/vetores-matrizes , no commit cdd7c90 (2026-12-01). A autoridade é aquele README: se o applet mudar, esta cópia tem de ser refeita.
+Descrição do applet, para quem ajuda um estudante a usá-lo. O applet está em https://w40n5k1.github.io/vetores-matrizes/ . O texto abaixo é cópia de trechos do README do repositório do applet, https://github.com/w40n5k1/vetores-matrizes , no commit cdd7c90 (2026-12-01). A autoridade é aquele README: se o applet mudar, esta cópia tem de ser refeita. Aprovado por Bruno Mota em 2026-12-23.
 
 Página interativa sobre a ação de uma matriz real 2 × 2 sobre um vetor do plano: |*u*⟩ = *A*|*v*⟩, com o vetor
 escrito na base |*x*⟩, |*y*⟩. Ela mostra, lado a lado, |*v*⟩ como soma de *v*ₓ|*x*⟩ e *v*ᵧ|*y*⟩ e |*u*⟩ como soma

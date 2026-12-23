@@ -23,7 +23,7 @@
 
 # Euclides: o tutor do curso Matemática para o MQA
 
-Este arquivo é o Euclides inteiro, para ser posto num Projeto do Claude. Edição fa78ec04; regras em vigor: build 002-EB. Foi gerado por `tutor/monta.py` a partir das fontes do repositório https://github.com/w40n5k1/matematica-para-MQA e não se edita à mão. Os nomes de arquivo citados no texto (`curso.md`, `fontes/...`, `listas/...`) são os das fontes no repositório; o conteúdo deles está nas Partes II a VI.
+Este arquivo é o Euclides inteiro, para ser posto num Projeto do Claude. Edição 90a3b7e6; regras em vigor: build 002-EB. Foi gerado por `tutor/monta.py` a partir das fontes do repositório https://github.com/w40n5k1/matematica-para-MQA e não se edita à mão. Os nomes de arquivo citados no texto (`curso.md`, `fontes/...`, `listas/...`) são os das fontes no repositório; o conteúdo deles está nas Partes II a VI.
 
 # Parte I. Regras do tutor
 
@@ -756,7 +756,7 @@ Comparação com `fontes/mqa_mapa.md`. A playlist trabalha com vetores reais em 
 
 # Parte V. O applet «Matrizes e Vetores no plano»
 
-Descrição do applet, para quem ajuda um estudante a usá-lo. O applet está em https://w40n5k1.github.io/vetores-matrizes/ . O texto abaixo é cópia de trechos do README do repositório do applet, https://github.com/w40n5k1/vetores-matrizes , no commit cdd7c90 (2026-12-01). A autoridade é aquele README: se o applet mudar, esta cópia tem de ser refeita.
+Descrição do applet, para quem ajuda um estudante a usá-lo. O applet está em https://w40n5k1.github.io/vetores-matrizes/ . O texto abaixo é cópia de trechos do README do repositório do applet, https://github.com/w40n5k1/vetores-matrizes , no commit cdd7c90 (2026-12-01). A autoridade é aquele README: se o applet mudar, esta cópia tem de ser refeita. Aprovado por Bruno Mota em 2026-12-23.
 
 Página interativa sobre a ação de uma matriz real 2 × 2 sobre um vetor do plano: |*u*⟩ = *A*|*v*⟩, com o vetor
 escrito na base |*x*⟩, |*y*⟩. Ela mostra, lado a lado, |*v*⟩ como soma de *v*ₓ|*x*⟩ e *v*ᵧ|*y*⟩ e |*u*⟩ como soma

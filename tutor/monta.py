@@ -9,7 +9,8 @@ euclides.md junta, nesta ordem: as regras do tutor (tutor/euclides_skill.md), o 
 das listas (listas/listaN/listaN.tex, passados de LaTeX para texto, com os rotulos por extenso), as notas dos
 videos, a descricao do applet e o mapa do MQA (fontes/).  Cada informacao continua morando na sua fonte:
 euclides.md nao se edita a mao.  A "edicao" que o arquivo declara sao os oito primeiros digitos do SHA-256 do
-seu conteudo, sem o cabecalho; muda sempre que qualquer fonte muda.
+seu conteudo, sem o cabecalho; muda sempre que qualquer fonte muda.  O arquivo declara tambem a build em vigor das regras e, se houver, a que
+esta em teste.
 """
 import hashlib, pathlib, re, sys
 
