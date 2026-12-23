@@ -13,11 +13,22 @@ As listas 0 e 1 são recomendadas a todos, inclusive a quem já sabe álgebra li
 
 Faça as listas no seu ritmo. Nas partes marcadas «No applet», escreva a sua previsão antes de olhar.
 
+## O seu tutor
+
+O Euclides é um tutor que você monta no [Claude](https://claude.ai). Ele tira dúvidas, dá pistas e confere o que você fez, em vez de entregar as respostas.
+
+1. Baixe este repositório: botão «Code», opção «Download ZIP», e descompacte.
+2. No claude.ai, crie um Projeto e ponha nos arquivos dele: `euclides_skill.md`, `curso.md`, os dois arquivos `.md` de `fontes/` e os PDFs das listas.
+3. Nas instruções do Projeto, escreva: «Você é o Euclides. Siga o arquivo euclides_skill.md.»
+4. Abra uma conversa no Projeto e conte de onde você vem e o que já conhece. Quando quiser pular uma lista ou parte dela, avise.
+5. Ao fim de uma sessão, escreva CADERNO. O Euclides devolve um arquivo `caderno.md`, a memória dele entre conversas: guarde-o nos arquivos do Projeto, no lugar do anterior.
+
 ## O que há aqui
 
 | Onde | O quê |
 |---|---|
 | [`curso.md`](curso.md) | o plano do curso: alvo, sequência, formato e notação das listas |
+| [`euclides_skill.md`](euclides_skill.md) | as instruções do tutor |
 | [`listas/`](listas) | cada lista em PDF, com a fonte em LaTeX |
 | [`fontes/3b1b_algebra_linear.md`](fontes/3b1b_algebra_linear.md) | notas sobre o conteúdo dos 16 vídeos; `check_3b1b.py` confere a aritmética |
 | [`fontes/mqa_mapa.md`](fontes/mqa_mapa.md) | a matemática que o MQA cobra, bloco a bloco |
